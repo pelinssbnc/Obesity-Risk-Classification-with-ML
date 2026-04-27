@@ -29,5 +29,3 @@ Temel hedefler:
 | Ortam           | Jupyter Notebook                     |
 
 ---
-ithub.com/KULLANICI_ADINIZ/obezite-riski-siniflandirma.git
-   cd obezite-riski-siniflandirma
